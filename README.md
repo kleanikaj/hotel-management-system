@@ -16,3 +16,11 @@ A desktop application built with JavaFX for managing hotel rooms, bookings, gues
 ## Project Background
 This project was originally developed as part of a group project.  
 This repository showcases my version of the implementation.
+
+## Login Information
+The application uses a simple authentication system.
+
+Default credentials:
+
+Username: admin  
+Password: admin123
