@@ -1,0 +1,13 @@
+roomNumber,roomType,available
+101,STANDARD,true
+102,STANDARD,true
+103,STANDARD,true
+201,DELUXE,true
+202,DELUXE,true
+301,SUITE,true
+204,DELUXE,true
+305,SUITE,true
+401,SUITE,true
+402,SUITE,true
+403,DELUXE,true
+501,STANDARD,true

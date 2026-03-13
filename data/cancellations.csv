@@ -1,0 +1,5 @@
+cancellationId,bookingId,cancelledAt,refundAmount,refundPercentage,reason
+C001,B003,2026-02-09T15:19:13.6046317,0.0,0.0,Kot per sport
+C002,B005,2026-02-09T20:46:09.4465182,756.0,90.0,Nderova mendje
+C003,B001,2026-02-09T22:06:31.6256783,324.0,90.0,No reason specified
+C004,B008,2026-02-10T12:26:49.2688319,216.0,90.0,no reason
